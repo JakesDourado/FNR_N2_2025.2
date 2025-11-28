@@ -1,0 +1,27 @@
+# Node
+node_modules/
+.env
+npm-debug.log
+dist/
+build/
+
+# VSCode
+.vscode/
+
+# SQLite
+backend/data/*.sqlite
+backend/data/*.db
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# React/Vite
+frontend/dist/
+frontend/node_modules/
+
+# Others
+*.local
